@@ -1,0 +1,357 @@
+[
+  {
+    "cluster": "Computer Science · Systems",
+    "description": "Building the digital infrastructure of the world — from operating systems and compilers to backend services, cloud platforms, and cybersecurity. Students who love problem-solving, logical thinking, and building things that scale will thrive here. India's largest job market for engineering graduates.",
+    "sample_roles": [
+      "Software Engineer", "Backend Developer", "Full Stack Developer",
+      "Systems Programmer", "DevOps Engineer", "Cloud Architect",
+      "Cybersecurity Analyst", "Machine Learning Engineer", "Data Engineer"
+    ],
+    "entry_paths": [
+      "JEE Main/Advanced → CSE at IIT/NIT/IIIT",
+      "State CET → B.E/B.Tech CSE at state university",
+      "BCA → MCA (management quota or entrance-based)",
+      "B.Sc Computer Science → industry or M.Sc CS",
+      "Diploma in CS → Lateral entry B.Tech",
+      "Class 12 PCM → Self-taught/bootcamp → internship track"
+    ],
+    "key_skills": [
+      "Programming (Python, Java, C++)", "Data Structures & Algorithms",
+      "Problem Solving", "System Design", "Mathematics (Discrete, Linear Algebra)",
+      "Version Control (Git)", "Debugging", "Cloud Platforms (AWS/GCP/Azure)"
+    ],
+    "related_subjects": ["Mathematics", "Physics", "Computer Science", "Statistics"],
+    "riasec_fit": ["I", "C", "R"],
+    "stream_requirement": "science_pcm",
+    "typical_entrance_exams": ["JEE Main", "JEE Advanced", "State CET", "NIMCET"],
+    "salary_range_india": "4–30 LPA entry-level depending on company tier",
+    "growth_outlook": "Very High — India has 5M+ software jobs and growing"
+  },
+  {
+    "cluster": "Electrical / Energy Engineering",
+    "description": "Powering India's future — from the national grid to renewable solar farms, EV charging infrastructure, and smart city systems. This cluster combines deep physics and mathematics with real-world impact in energy transition. GATE scores open PSU doors with job security.",
+    "sample_roles": [
+      "Power Systems Engineer", "Renewable Energy Engineer", "Electrical Design Engineer",
+      "Grid Operations Analyst", "Solar/Wind Energy Consultant",
+      "SCADA Specialist", "Substation Engineer", "EV Systems Engineer"
+    ],
+    "entry_paths": [
+      "JEE Main → B.E/B.Tech Electrical Engineering at NIT/state college",
+      "JEE Advanced → IIT EE (Electrical Engineering)",
+      "Diploma in Electrical → Lateral entry B.Tech",
+      "B.Tech EE → GATE → PSU (BHEL, NTPC, PGCIL, ONGC)",
+      "B.Tech EE → M.Tech Power Systems",
+      "State CET → B.E Electrical at state university"
+    ],
+    "key_skills": [
+      "Circuit Analysis", "Power Systems", "Electrical Machines",
+      "Control Systems", "Mathematics (Calculus, Linear Algebra)",
+      "AutoCAD/ETAP simulation", "Physics (Electromagnetism)",
+      "Renewable Energy technologies"
+    ],
+    "related_subjects": ["Mathematics", "Physics", "Chemistry"],
+    "riasec_fit": ["R", "I"],
+    "stream_requirement": "science_pcm",
+    "typical_entrance_exams": ["JEE Main", "JEE Advanced", "GATE", "State CET"],
+    "salary_range_india": "3–12 LPA; PSU roles offer 8–15 LPA with job security",
+    "growth_outlook": "High — India adding 500GW renewable by 2030 creates massive demand"
+  },
+  {
+    "cluster": "Mechatronics & Embedded Systems",
+    "description": "Where mechanical engineering meets electronics and software — building robots, drones, IoT devices, industrial automation systems, and autonomous vehicles. This is the cluster at the heart of Industry 4.0 and India's manufacturing push (Make in India).",
+    "sample_roles": [
+      "Robotics Engineer", "Embedded Systems Engineer", "IoT Developer",
+      "Control Systems Engineer", "Automation Engineer",
+      "Drone Systems Engineer", "CNC/CAM Programmer", "Product Design Engineer"
+    ],
+    "entry_paths": [
+      "JEE → B.E Mechatronics/Mechanical/ECE at IIT/NIT",
+      "State CET → B.E Mechanical or ECE with embedded electives",
+      "Polytechnic Diploma → Lateral B.Tech Mechatronics",
+      "B.Tech → M.Tech Robotics/Mechatronics",
+      "Short courses: Arduino/Raspberry Pi → robotics competitions → internships"
+    ],
+    "key_skills": [
+      "Embedded C/C++", "Microcontrollers (Arduino, STM32)",
+      "CAD (SolidWorks, AutoCAD)", "Control Theory",
+      "PCB Design", "Sensors and Actuators",
+      "Python for automation", "PLC Programming"
+    ],
+    "related_subjects": ["Mathematics", "Physics", "Computer Science"],
+    "riasec_fit": ["R", "I", "C"],
+    "stream_requirement": "science_pcm",
+    "typical_entrance_exams": ["JEE Main", "JEE Advanced", "State CET", "Polytechnic CET"],
+    "salary_range_india": "3.5–15 LPA depending on specialisation and company",
+    "growth_outlook": "High — EV, defence, manufacturing automation are growing rapidly"
+  },
+  {
+    "cluster": "Medical · NEET pathway",
+    "description": "Serving society at its most fundamental level — diagnosing, treating, and preventing illness. India needs 2 million more doctors by 2030. MBBS is the primary entry point, but BDS, BAMS, BHMS, and nursing are equally respected pathways with strong demand in rural India.",
+    "sample_roles": [
+      "MBBS General Practitioner", "Surgeon (after MS/MD)", "Dentist (BDS)",
+      "AYUSH Practitioner (BAMS/BHMS)", "Paediatrician", "Cardiologist",
+      "Medical Researcher", "Public Health Officer", "Psychiatrist"
+    ],
+    "entry_paths": [
+      "NEET UG → MBBS (Government college: 5.5 years)",
+      "NEET UG → BDS (4.5 years + 1 year internship)",
+      "NEET UG → BAMS/BHMS/BUMS (Ayurveda/Homeopathy)",
+      "NEET UG → B.Sc Nursing",
+      "MBBS → NEET PG → MD/MS specialisation",
+      "B.Sc Allied Health Sciences → clinical roles"
+    ],
+    "key_skills": [
+      "Biology (essential — minimum 70% required)", "Chemistry",
+      "Patient Communication", "Anatomy & Physiology",
+      "Critical Thinking", "Empathy and Ethics",
+      "Problem Diagnosis", "Clinical Procedures"
+    ],
+    "related_subjects": ["Biology", "Chemistry", "Physics"],
+    "riasec_fit": ["S", "I", "R"],
+    "stream_requirement": "science_pcb",
+    "typical_entrance_exams": ["NEET UG", "NEET PG (post-MBBS)", "AIIMS (now merged with NEET)"],
+    "hard_gate": "Biology subject required with minimum 60% marks",
+    "salary_range_india": "Government: 6–15 LPA; Private specialist: 15–80 LPA",
+    "growth_outlook": "Very High — India's doctor-to-population ratio far below WHO norms"
+  },
+  {
+    "cluster": "Biomedical & Life Sciences",
+    "description": "The science behind life itself — from drug discovery and genetic engineering to environmental health and clinical research. Not the MBBS path, but equally impactful for students who love biology and research. Strong opportunities in pharma, biotech startups, and government research organisations.",
+    "sample_roles": [
+      "Bioinformatician", "Lab Researcher", "Biomedical Engineer",
+      "Clinical Research Associate", "Pharmacologist", "Genetic Counsellor",
+      "Food Scientist", "Biotechnology Scientist", "Environmental Health Officer"
+    ],
+    "entry_paths": [
+      "B.Sc Biotechnology/Biochemistry/Microbiology → M.Sc → PhD",
+      "B.Tech Biomedical Engineering (JEE or state CET)",
+      "NEET → B.Pharma (pharmacy pathway)",
+      "IIT JAM → M.Sc Life Sciences at IITs",
+      "B.Sc Biology → CSIR-NET → Research at CSIR labs",
+      "B.Sc → MBA (Biotechnology Management)"
+    ],
+    "key_skills": [
+      "Biology (strong foundation required)", "Chemistry",
+      "Laboratory Techniques (PCR, cell culture, ELISA)",
+      "Data Analysis (R, Python)", "Scientific Writing",
+      "Statistics", "Bioinformatics tools"
+    ],
+    "related_subjects": ["Biology", "Chemistry", "Mathematics", "Physics"],
+    "riasec_fit": ["I", "S", "R"],
+    "stream_requirement": "science_pcb",
+    "typical_entrance_exams": ["NEET (for B.Pharma)", "IIT JAM", "CSIR-NET", "State science entrance"],
+    "salary_range_india": "3–10 LPA for B.Sc roles; 8–20 LPA post-PhD/industry",
+    "growth_outlook": "High — India pharma is world's 3rd largest by volume; biotech growing"
+  },
+  {
+    "cluster": "Commerce & Finance",
+    "description": "The financial backbone of every business and government — from auditing and taxation to investment banking, fintech, and entrepreneurship. CA (Chartered Accountancy) is India's most respected commerce credential. Commerce students have the widest range of professional entry points.",
+    "sample_roles": [
+      "Chartered Accountant (CA)", "Financial Analyst", "Investment Banker",
+      "Actuary", "Cost Accountant (CMA)", "Tax Consultant",
+      "Company Secretary (CS)", "Equity Research Analyst", "CFO (long-term)"
+    ],
+    "entry_paths": [
+      "Class 12 Commerce → B.Com → CA Foundation/Intermediate/Final",
+      "Class 12 → BBA Finance → MBA Finance",
+      "B.Com → CMA (Cost Management Accountancy)",
+      "Class 12 → B.Com (Honours) → ICAI membership",
+      "B.Com → CS (Company Secretary)",
+      "Class 12 → BBA → Stock Broking/Banking certifications"
+    ],
+    "key_skills": [
+      "Accountancy", "Financial Modelling", "Taxation (Income Tax, GST)",
+      "Auditing", "Business Law", "Excel/Tally", "Economics",
+      "Communication", "Analytical Thinking"
+    ],
+    "related_subjects": ["Accountancy", "Business Studies", "Economics", "Mathematics"],
+    "riasec_fit": ["C", "E", "I"],
+    "stream_requirement": "commerce",
+    "typical_entrance_exams": ["CA Foundation (ICAI)", "CMA Foundation", "IPMAT (IIM Indore)", "SET", "CUET"],
+    "salary_range_india": "CA: 7–25 LPA; Financial Analyst: 4–15 LPA entry",
+    "growth_outlook": "High — GST, fintech, and startup ecosystem create strong demand"
+  },
+  {
+    "cluster": "Public Policy · Energy & Infra",
+    "description": "Shaping India's future at the systems level — infrastructure planning, energy policy, climate governance, and social development. The IAS/UPSC route is the pinnacle, but policy think tanks, NGOs, ADB/World Bank, and state-level roles offer equally meaningful careers for change-makers.",
+    "sample_roles": [
+      "IAS / IPS Officer", "Policy Analyst", "Infrastructure Planner",
+      "Energy Policy Researcher", "NGO Programme Manager",
+      "Urban Development Specialist", "Environmental Regulator",
+      "Public Health Administrator", "Development Economist"
+    ],
+    "entry_paths": [
+      "Any UG degree → UPSC Civil Services Exam (IAS/IFS/IPS/IRS)",
+      "BA Economics / Political Science → MA Public Policy (IIPA, Azim Premji University)",
+      "Engineering → MBA Public Policy",
+      "B.A/B.Sc → Social Work (MSW) → NGO leadership",
+      "B.Sc Physics → Energy Policy research",
+      "Graduation → State PCS (Provincial Civil Service)"
+    ],
+    "key_skills": [
+      "General Knowledge & Current Affairs", "Essay Writing",
+      "Economics", "Governance & Administration",
+      "Data Analysis for policy", "Communication & Leadership",
+      "Critical Thinking", "Regional Language Fluency"
+    ],
+    "related_subjects": ["History", "Political Science", "Economics", "Geography", "Sociology"],
+    "riasec_fit": ["S", "I", "E"],
+    "stream_requirement": "any",
+    "typical_entrance_exams": ["UPSC CSE", "State PCS", "CLAT (for law pathway)", "GRE (for foreign policy master's)"],
+    "salary_range_india": "IAS: 56,100–2,50,000 INR/month (Grade Pay + allowances); NGO: 4–15 LPA",
+    "growth_outlook": "Stable — government always needs administrators; climate policy is booming"
+  },
+  {
+    "cluster": "Design & Creative Arts",
+    "description": "Creating the visual and experiential world — UI/UX design, architecture, industrial design, fashion, animation, and visual communication. India's design sector is growing rapidly with the rise of startups, e-commerce, and digital media. NID and NIFT are India's premier design institutes.",
+    "sample_roles": [
+      "UX/UI Designer", "Graphic Designer", "Architect",
+      "Industrial / Product Designer", "Fashion Designer",
+      "Animator (2D/3D)", "Art Director", "Illustrator",
+      "Interior Designer", "Motion Graphics Artist"
+    ],
+    "entry_paths": [
+      "Class 12 Any Stream → NID entrance (B.Des) — NATA/NID DAT exam",
+      "Class 12 → NIFT entrance → B.Des Fashion",
+      "Class 12 PCM → B.Arch (NATA exam, 5 years)",
+      "Class 12 → B.Des at Srishti/Pearl/MIT-ID",
+      "Class 12 → B.F.A (Bachelor of Fine Arts)",
+      "Self-taught portfolio → freelancing → design bootcamps"
+    ],
+    "key_skills": [
+      "Visual Thinking & Aesthetics", "Sketching & Drawing",
+      "Design Tools (Figma, Adobe Suite, Blender)",
+      "Typography & Colour Theory", "User Research (for UX)",
+      "3D Modelling (for architecture/product design)",
+      "Portfolio building", "Creative Problem Solving"
+    ],
+    "related_subjects": ["Fine Arts", "Mathematics (for Architecture)", "Computer Science", "English"],
+    "riasec_fit": ["A", "I", "E"],
+    "stream_requirement": "any",
+    "typical_entrance_exams": ["NID DAT", "NIFT Entrance", "NATA", "UCEED (IITs)", "Pearl Academy"],
+    "salary_range_india": "3–25 LPA depending on specialisation; top UX designers at tech firms earn 20+ LPA",
+    "growth_outlook": "High — UX/UI is booming; architecture growing with smart city push"
+  },
+  {
+    "cluster": "Agriculture & Environment",
+    "description": "Feeding India and protecting its natural resources — from precision farming and agritech startups to forest conservation, climate science, and food technology. With 60% of India's population in agriculture, innovation here has the deepest societal impact. ICAR institutes are premier.",
+    "sample_roles": [
+      "Agronomist", "Agricultural Officer (Govt)", "Farm Manager",
+      "Agritech Entrepreneur", "Environmental Scientist",
+      "Food Technologist", "Forest Officer (IFS)", "Climate Researcher",
+      "Soil Scientist", "Agricultural Economist"
+    ],
+    "entry_paths": [
+      "Class 12 PCB/PCM → B.Sc Agriculture (state ag universities, ICAR SAUs)",
+      "NEET (Biology) → B.Sc Agriculture (some states)",
+      "Class 12 → B.Sc Environmental Science",
+      "B.Sc Agriculture → M.Sc → ICAR JRF → PhD",
+      "UPSC IFS (Indian Forest Service) → after graduation",
+      "Class 12 → B.Tech Agricultural Engineering (JEE or CET)"
+    ],
+    "key_skills": [
+      "Biology (essential)", "Soil & Crop Science", "Agricultural Economics",
+      "GIS & Remote Sensing", "Chemistry",
+      "Data Analysis for precision agriculture", "Field Research",
+      "Government scheme knowledge (PM-KISAN, MGNREGS)"
+    ],
+    "related_subjects": ["Biology", "Chemistry", "Mathematics", "Geography"],
+    "riasec_fit": ["R", "I", "S"],
+    "stream_requirement": "science_pcb",
+    "typical_entrance_exams": ["ICAR AIEEA", "UPSC IFS", "State Agriculture Entrance", "JEE for Agricultural Engineering"],
+    "salary_range_india": "Govt Agricultural Officer: 5–15 LPA; Agritech startup: 4–18 LPA",
+    "growth_outlook": "High — Government prioritising agritech; climate change creates demand for environmental roles"
+  },
+  {
+    "cluster": "Law & Governance",
+    "description": "Upholding rights, resolving disputes, and shaping policy — from litigation and corporate law to constitutional law and human rights. With India's growing startup ecosystem and regulatory complexity, corporate lawyers and IP specialists are in high demand alongside traditional court practice.",
+    "sample_roles": [
+      "Advocate (District/High/Supreme Court)", "Corporate Lawyer",
+      "Intellectual Property (IP) Specialist", "Judge (after years of practice)",
+      "Legal Advisor (MNC/Startup)", "Public Prosecutor",
+      "Human Rights Lawyer", "Compliance Officer", "IPS/IRS Officer (UPSC)"
+    ],
+    "entry_paths": [
+      "Class 12 Any Stream → CLAT → 5-year BA LLB (integrated) at NLUs",
+      "Graduation (any) → 3-year LLB from BCI-approved college",
+      "Class 12 → LSAT India → Private law school",
+      "LLB → Enrolment with Bar Council → Litigation practice",
+      "LLB/LLM → Judicial Services Exam → Judgeship",
+      "LLB → Corporate law → UPSC (Law optional)"
+    ],
+    "key_skills": [
+      "Legal Research & Drafting", "Constitutional Law",
+      "Contract Law", "Logical Argumentation",
+      "Reading Comprehension", "General Awareness",
+      "Communication & Persuasion", "Critical Analysis"
+    ],
+    "related_subjects": ["English", "History", "Political Science", "Economics", "Sociology"],
+    "riasec_fit": ["E", "S", "I"],
+    "stream_requirement": "any",
+    "typical_entrance_exams": ["CLAT", "AILET", "LSAT India", "MH-CET Law", "Judicial Services Exam"],
+    "salary_range_india": "Junior Advocate: 2–5 LPA early years; Corporate: 8–25 LPA; Partner: 30–100 LPA",
+    "growth_outlook": "High — Startup legal, IP law, and ADR are fast-growing segments"
+  },
+  {
+    "cluster": "Teaching & Education",
+    "description": "Shaping every other profession — teachers, professors, educational technologists, and curriculum designers build human capital. With India's 1.5 million schools and NEP 2020 reforms, there's massive demand for quality educators at every level. EdTech has created exciting new roles.",
+    "sample_roles": [
+      "School Teacher (Primary/Secondary)", "Professor / Lecturer",
+      "Educational Content Creator", "Corporate Trainer",
+      "EdTech Curriculum Designer", "Special Needs Educator",
+      "School Principal / Vice Principal", "Academic Researcher",
+      "Coaching Institute Instructor"
+    ],
+    "entry_paths": [
+      "Class 12 → B.Ed (Bachelor of Education, 2-year post-graduation entry)",
+      "Class 12 → Integrated B.A/B.Sc + B.Ed (4-year)",
+      "Graduation + B.Ed → TET/CTET → Government Teacher",
+      "Graduation → UGC-NET → Lecturer/Assistant Professor",
+      "Graduation → State TET → Primary school teacher",
+      "Graduation → D.El.Ed → Primary teacher rural areas"
+    ],
+    "key_skills": [
+      "Subject Matter Expertise", "Communication & Presentation",
+      "Classroom Management", "Curriculum Design",
+      "Patience & Empathy", "Assessment & Feedback",
+      "Digital Tools (Google Classroom, LMS)", "Research Skills"
+    ],
+    "related_subjects": ["Any subject of specialisation", "Psychology", "Sociology", "Education"],
+    "riasec_fit": ["S", "A", "C"],
+    "stream_requirement": "any",
+    "typical_entrance_exams": ["CTET", "State TET", "UGC-NET", "B.Ed Entrance (state-level)", "DSSSB"],
+    "salary_range_india": "Govt Teacher: 4–9 LPA; EdTech: 5–20 LPA; Professor: 6–18 LPA",
+    "growth_outlook": "Stable — Teacher shortage in rural India; EdTech booming post-COVID"
+  },
+  {
+    "cluster": "Media & Communication",
+    "description": "Telling the stories that shape public opinion — journalism, filmmaking, advertising, public relations, digital content creation, and broadcasting. India's media industry is one of the world's largest. The digital revolution has created millions of creator-economy jobs alongside traditional media roles.",
+    "sample_roles": [
+      "Journalist (Print/Digital/TV)", "Filmmaker / Director",
+      "Content Creator (YouTube/Instagram)", "Advertising Copywriter",
+      "Public Relations Manager", "Social Media Manager",
+      "Radio Jockey", "Screenwriter", "Documentary Filmmaker",
+      "Brand Communications Manager"
+    ],
+    "entry_paths": [
+      "Class 12 Any → BA Mass Communication / Journalism",
+      "Class 12 → FTII entrance → Film & Television Institute",
+      "Class 12 → IIMC entrance → PG Diploma in Journalism",
+      "Class 12 → BA English/Hindi → MA Journalism",
+      "Self-start: YouTube/Instagram channel → brand deals → career",
+      "Graduation → Advertising agencies as copywriter/strategist"
+    ],
+    "key_skills": [
+      "Writing & Storytelling", "Video Production & Editing",
+      "Photography", "Social Media Strategy",
+      "Public Speaking", "Research & Fact-checking",
+      "Adobe Premiere/Final Cut Pro", "Canva / Graphic Design basics"
+    ],
+    "related_subjects": ["English", "Hindi", "History", "Political Science", "Fine Arts"],
+    "riasec_fit": ["A", "E", "S"],
+    "stream_requirement": "any",
+    "typical_entrance_exams": ["IIMC Entrance", "FTII Entrance", "JMI Mass Communication", "CUET for BA"],
+    "salary_range_india": "Digital creator: 2–50 LPA (varies wildly); Journalist: 3–12 LPA; Advertising: 4–15 LPA",
+    "growth_outlook": "High — India's internet user base of 900M+ creates massive content demand"
+  }
+]
