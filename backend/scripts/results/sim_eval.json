@@ -1,0 +1,29 @@
+{
+  "n_profiles": 500,
+  "n_failed": 0,
+  "metrics": {
+    "mean_ndcg_at_3": 0.797,
+    "ece": 0.163,
+    "ses_score_gap_pct": 5.5,
+    "gender_score_gap_pct": 0.3
+  },
+  "fairness": {
+    "ses_scores": {
+      "very_low": 69.1,
+      "low": 70.5,
+      "medium": 65.0,
+      "high": 68.9
+    },
+    "gender_scores": {
+      "male": 68.2,
+      "female": 68.3,
+      "other": 68.5
+    }
+  },
+  "interpretation": {
+    "ndcg": "Good (target >=0.70)",
+    "ece": "Calibration needs work (target <=0.10)",
+    "ses_fairness": "Acceptable (5.5pt)",
+    "gender_fairness": "Acceptable (0.3pt)"
+  }
+}

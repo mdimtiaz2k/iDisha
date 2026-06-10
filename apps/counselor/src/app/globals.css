@@ -1,0 +1,18 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: light;
+}
+
+body {
+  background:
+    radial-gradient(circle at top, rgba(217, 119, 87, 0.18), transparent 34rem),
+    linear-gradient(180deg, #fbf7f2 0%, #f6f1e8 44%, #efe5d8 100%);
+  font-family: var(--font-inter), var(--font-devanagari), sans-serif;
+}
+
+.font-display {
+  font-family: "Iowan Old Style", "Palatino Linotype", "Book Antiqua", serif;
+}

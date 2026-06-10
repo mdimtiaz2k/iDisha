@@ -1,0 +1,265 @@
+[
+  {
+    "rule_id": "R001",
+    "name": "NEET Biology Hard Gate",
+    "description": "Medical (NEET) pathway requires Biology as a compulsory subject with minimum 60% marks. Based on MCI regulations and NEET UG eligibility criteria.",
+    "condition": {
+      "cluster": "Medical · NEET pathway"
+    },
+    "consequence": "NEET eligibility requires Biology in Class 12 with at least 60% aggregate in PCB.",
+    "priority": 10,
+    "hard_gate": true,
+    "warning": "Students without Biology in Class 12 are ineligible for NEET UG. Consider Biomedical & Life Sciences instead.",
+    "recommendation": "Ensure Physics, Chemistry, Biology (PCB) stream in Class 11-12 to stay eligible."
+  },
+  {
+    "rule_id": "R002",
+    "name": "Medical Stream Requirement",
+    "description": "Medical careers through NEET require Science-PCB stream. Commerce or Arts students are not eligible.",
+    "condition": {
+      "cluster": "Medical · NEET pathway",
+      "stream": ["commerce", "arts", "undecided"]
+    },
+    "consequence": "Science PCB stream is mandatory for NEET. Current stream does not meet this requirement.",
+    "priority": 10,
+    "hard_gate": true,
+    "warning": "Switching to PCB stream in Class 11 is the only path to NEET eligibility.",
+    "recommendation": "If medicine is the goal and you are in Class 9-10, choose Science PCB in Class 11."
+  },
+  {
+    "rule_id": "R003",
+    "name": "JEE PCM Stream Requirement — Engineering",
+    "description": "JEE-based engineering (IIT/NIT/IIIT/state colleges) requires Physics, Chemistry, Mathematics stream. Biology-only students have very limited options.",
+    "condition": {
+      "clusters": [
+        "Electrical / Energy Engineering",
+        "Mechatronics & Embedded Systems"
+      ],
+      "stream": ["science_pcb", "commerce", "arts", "undecided"]
+    },
+    "consequence": "JEE and most engineering entrance exams require PCM (Physics, Chemistry, Mathematics). PCB stream has very limited engineering options.",
+    "priority": 9,
+    "hard_gate": true,
+    "warning": "Electrical and Mechatronics Engineering requires strong Mathematics. PCB stream students should consider Biomedical Engineering instead.",
+    "recommendation": "If you are in Class 9-10 and want engineering, choose PCM (with Mathematics) in Class 11."
+  },
+  {
+    "rule_id": "R004",
+    "name": "CS Engineering Stream Recommendation",
+    "description": "Computer Science engineering through JEE is best suited to PCM students, but BCA and B.Sc CS provide alternate access from any stream.",
+    "condition": {
+      "cluster": "Computer Science · Systems",
+      "stream": "science_pcm"
+    },
+    "consequence": "PCM stream is optimal for JEE-based CSE admission at IIT/NIT/IIIT.",
+    "priority": 8,
+    "hard_gate": false,
+    "recommendation": "JEE Main → CSE at NIT/IIIT is the most direct path. Practice Data Structures and Algorithms early."
+  },
+  {
+    "rule_id": "R005",
+    "name": "CS Accessible Without PCM via BCA/BSc Route",
+    "description": "Computer Science is accessible to non-PCM students through BCA, B.Sc Computer Science, and self-learning paths.",
+    "condition": {
+      "cluster": "Computer Science · Systems",
+      "stream": ["commerce", "arts", "science_pcb"]
+    },
+    "consequence": "BCA (3 years) or B.Sc CS are strong alternatives to JEE-based CSE for non-PCM students.",
+    "priority": 6,
+    "hard_gate": false,
+    "recommendation": "Consider BCA → MCA or B.Sc CS → industry. Many top software companies hire from these pathways. Start with free online coding courses (CS50, freeCodeCamp) now."
+  },
+  {
+    "rule_id": "R006",
+    "name": "Biomedical Sciences Biology Requirement",
+    "description": "Biomedical and Life Sciences careers require a strong Biology foundation. Students without Biology background will find core research roles inaccessible.",
+    "condition": {
+      "cluster": "Biomedical & Life Sciences"
+    },
+    "consequence": "Biology is essential for Biomedical and Life Sciences research careers.",
+    "priority": 9,
+    "hard_gate": false,
+    "warning": "Without Biology in Class 12, access is limited to Biomedical Engineering via JEE (which requires PCM instead).",
+    "recommendation": "PCB stream is recommended. Also focus on Chemistry — most biotech roles require organic chemistry knowledge."
+  },
+  {
+    "rule_id": "R007",
+    "name": "Commerce Finance Stream Alignment",
+    "description": "Commerce and Finance careers are most naturally accessed from Commerce stream, but are open to all streams for management (MBA) routes.",
+    "condition": {
+      "cluster": "Commerce & Finance",
+      "stream": "commerce"
+    },
+    "consequence": "Commerce stream directly prepares students for B.Com, CA Foundation, and finance-related undergraduate programmes.",
+    "priority": 8,
+    "hard_gate": false,
+    "recommendation": "Start CA Foundation preparation in Class 12 alongside board exams. ICAI offers strong placement support."
+  },
+  {
+    "rule_id": "R008",
+    "name": "Non-Commerce Students Can Enter Finance via MBA",
+    "description": "Science or Arts students can access Finance careers through MBA programmes after any undergraduate degree.",
+    "condition": {
+      "cluster": "Commerce & Finance",
+      "stream": ["science_pcm", "science_pcb", "arts"]
+    },
+    "consequence": "MBA Finance from IIM/top B-schools opens Finance careers for students from any stream.",
+    "priority": 5,
+    "hard_gate": false,
+    "recommendation": "Any undergraduate degree + CAT exam → IIM → Finance roles. Strong quantitative skills help. Start preparing for quantitative aptitude."
+  },
+  {
+    "rule_id": "R009",
+    "name": "Low SES — Government Scholarship Priority",
+    "description": "Students from lower socioeconomic backgrounds should be prioritised for government scholarship and free-seat information across all engineering and medical pathways.",
+    "condition": {
+      "ses_level": ["low", "very_low"]
+    },
+    "consequence": "Government scholarships, SC/ST/OBC reservations, and free-seat quotas are available and should be actively explored.",
+    "priority": 7,
+    "hard_gate": false,
+    "recommendation": "Explore: Post-Matric Scholarship (National), NSP (National Scholarship Portal), state-level minority/SC/ST scholarships, PM Yasasvi scheme. Many IITs and NITs have 100% fee waiver for family income < 1 LPA."
+  },
+  {
+    "rule_id": "R010",
+    "name": "Rural Location — Agriculture Career Boost",
+    "description": "Students from rural backgrounds have natural exposure to agriculture and can leverage this experience. Government agricultural officer roles offer stable careers in rural India.",
+    "condition": {
+      "location_type": "rural",
+      "cluster": "Agriculture & Environment"
+    },
+    "consequence": "Rural background provides first-hand understanding of agricultural challenges — a significant advantage in this field.",
+    "priority": 7,
+    "hard_gate": false,
+    "recommendation": "ICAR agricultural universities admit students from rural backgrounds strongly. Krishi Vigyan Kendra (KVK) internships can be arranged while in school."
+  },
+  {
+    "rule_id": "R011",
+    "name": "Agriculture Biology Alignment",
+    "description": "Agriculture and Environmental Science careers require Biology foundation, making Science-PCB stream the natural pathway.",
+    "condition": {
+      "cluster": "Agriculture & Environment",
+      "stream": "science_pcb"
+    },
+    "consequence": "PCB stream directly maps to B.Sc Agriculture, B.Sc Environmental Science, and ICAR entrance exams.",
+    "priority": 8,
+    "hard_gate": false,
+    "recommendation": "ICAR AIEEA is the national entrance for agriculture colleges. Many state agriculture universities have their own entrance exams."
+  },
+  {
+    "rule_id": "R012",
+    "name": "Law and Policy Open to All Streams",
+    "description": "Law and Public Policy are among the few careers genuinely open to students from any stream — Science, Commerce, or Arts.",
+    "condition": {
+      "clusters": ["Law & Governance", "Public Policy · Energy & Infra"]
+    },
+    "consequence": "CLAT (for law) and UPSC (for policy) accept graduates from any stream — no stream restriction.",
+    "priority": 6,
+    "hard_gate": false,
+    "recommendation": "Start reading newspapers daily (The Hindu, Indian Express) for UPSC/Law preparation. Develop strong English reading and writing habits."
+  },
+  {
+    "rule_id": "R013",
+    "name": "Design Creative Arts Open to All Streams",
+    "description": "NID, NIFT, and architecture programmes are open to students from any stream. Artistic talent and portfolio matter more than academic stream.",
+    "condition": {
+      "cluster": "Design & Creative Arts"
+    },
+    "consequence": "NID DAT, NIFT entrance, and NATA (Architecture) accept students from any Class 12 stream.",
+    "priority": 6,
+    "hard_gate": false,
+    "recommendation": "Build a portfolio of drawings, digital designs, or crafts now. NID preparation requires practice in spatial reasoning, colour theory, and creative problem solving."
+  },
+  {
+    "rule_id": "R014",
+    "name": "Media and Communication Open to All Streams",
+    "description": "Mass communication, journalism, and creative media are open to all streams. Language skills and creativity are the primary requirements.",
+    "condition": {
+      "cluster": "Media & Communication"
+    },
+    "consequence": "IIMC, JMI, and BA Mass Communication programmes accept students from any stream.",
+    "priority": 6,
+    "hard_gate": false,
+    "recommendation": "Start a blog, YouTube channel, or Instagram page to build your portfolio. IIMC entrance requires strong general knowledge and language skills."
+  },
+  {
+    "rule_id": "R015",
+    "name": "Teaching Open to All Streams",
+    "description": "Teaching careers are accessible from any stream. B.Ed (Bachelor of Education) is available after any graduation.",
+    "condition": {
+      "cluster": "Teaching & Education"
+    },
+    "consequence": "B.Ed and TET/CTET accept graduates from any undergraduate degree.",
+    "priority": 5,
+    "hard_gate": false,
+    "recommendation": "Choose a subject you love for undergraduate degree — you will likely teach that subject. Also consider EdTech roles (Byju's, Unacademy, etc.) which pay well and value communication skills."
+  },
+  {
+    "rule_id": "R016",
+    "name": "Low SES Engineering — Distance/Online Pathway",
+    "description": "For engineering aspirants from low SES backgrounds who cannot afford full-time college, distance education and online pathways provide access.",
+    "condition": {
+      "ses_level": ["low", "very_low"],
+      "clusters": ["Computer Science · Systems", "Electrical / Energy Engineering", "Mechatronics & Embedded Systems"]
+    },
+    "consequence": "IGNOU, YCMOU, and online platforms (NPTEL, Coursera) provide low-cost pathways to engineering knowledge and credentials.",
+    "priority": 6,
+    "hard_gate": false,
+    "recommendation": "IGNOU B.Tech in Computer Science is recognised and affordable. NPTEL courses from IITs are free. Internships and GitHub portfolio matter more than college brand in software."
+  },
+  {
+    "rule_id": "R017",
+    "name": "PCM High Math — JEE Preparation Recommended",
+    "description": "Students in PCM stream with strong mathematics (70%+) are well-positioned for JEE and should be encouraged to attempt it.",
+    "condition": {
+      "stream": "science_pcm",
+      "clusters": [
+        "Computer Science · Systems",
+        "Electrical / Energy Engineering",
+        "Mechatronics & Embedded Systems"
+      ]
+    },
+    "consequence": "Strong PCM academics and Mathematics performance indicate JEE readiness.",
+    "priority": 7,
+    "hard_gate": false,
+    "recommendation": "Start JEE preparation with NCERT mastery first, then move to HC Verma (Physics), RD Sharma (Math), and JD Lee (Chemistry). Attempt JEE Main at minimum — NIT/IIIT admission is achievable with good preparation."
+  },
+  {
+    "rule_id": "R018",
+    "name": "Biomedical Sciences PCB Positive Fit",
+    "description": "PCB students who love research have Biomedical Sciences as a strong alternative to the NEET medical pathway.",
+    "condition": {
+      "cluster": "Biomedical & Life Sciences",
+      "stream": "science_pcb"
+    },
+    "consequence": "Science PCB is the ideal stream for Biomedical and Life Sciences research career.",
+    "priority": 8,
+    "hard_gate": false,
+    "recommendation": "IIT JAM Life Sciences exam opens M.Sc at IITs — equivalent academic prestige to medical careers. CSIR labs, DBT, DST offer research fellowships."
+  },
+  {
+    "rule_id": "R019",
+    "name": "Public Policy — Any Stream Eligibility",
+    "description": "UPSC Civil Services (IAS/IPS/IFS) and public policy careers welcome graduates from all streams. Passion for governance and consistent preparation matter most.",
+    "condition": {
+      "cluster": "Public Policy · Energy & Infra"
+    },
+    "consequence": "UPSC and state PCS exams are open to graduates from any discipline.",
+    "priority": 6,
+    "hard_gate": false,
+    "recommendation": "Start reading Constitution of India and NCERT Political Science books now. The earlier you start, the stronger your optional subject foundation will be."
+  },
+  {
+    "rule_id": "R020",
+    "name": "Low SES — Medical Government Seat Priority",
+    "description": "Medical education through government medical colleges is subsidised and accessible to low SES students through reservation policies and fee waivers.",
+    "condition": {
+      "cluster": "Medical · NEET pathway",
+      "ses_level": ["low", "very_low"]
+    },
+    "consequence": "Government MBBS seats are heavily subsidised (< 50,000 INR/year vs 10-20 LPA in private colleges).",
+    "priority": 7,
+    "hard_gate": false,
+    "recommendation": "Focus on NEET rank in top 15,000 for government MBBS access. State government medical colleges are more accessible. SC/ST/OBC quotas significantly improve chances."
+  }
+]

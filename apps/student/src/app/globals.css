@@ -1,0 +1,35 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: light;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background:
+    radial-gradient(circle at top, rgba(217, 119, 87, 0.2), transparent 32rem),
+    linear-gradient(180deg, #fbf7f2 0%, #f6f1e8 46%, #efe5d8 100%);
+  font-family: var(--font-inter), var(--font-devanagari), sans-serif;
+}
+
+::selection {
+  background: rgba(217, 119, 87, 0.2);
+  color: #29261b;
+}
+
+.font-display {
+  font-family: "Iowan Old Style", "Palatino Linotype", "Book Antiqua", serif;
+}
+
+.soft-grid {
+  background-image:
+    linear-gradient(rgba(41, 38, 27, 0.06) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(41, 38, 27, 0.06) 1px, transparent 1px);
+  background-size: 24px 24px;
+  mask-image: linear-gradient(to bottom, rgba(0, 0, 0, 0.75), transparent 85%);
+}

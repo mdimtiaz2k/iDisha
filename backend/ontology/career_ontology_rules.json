@@ -1,0 +1,242 @@
+[
+  {
+    "rule_id": "R001",
+    "name": "NEET_mandatory_for_medical",
+    "description": "MBBS/BDS/AYUSH pathway strictly requires NEET UG qualification",
+    "condition": {
+      "cluster": "Medical · NEET pathway",
+      "requires": "NEET UG score ≥ cutoff (varies by college/category)"
+    },
+    "consequence": "Without NEET, direct MBBS admission is not possible in India",
+    "priority": 10,
+    "hard_gate": true
+  },
+  {
+    "rule_id": "R002",
+    "name": "JEE_for_IIT_NIT",
+    "description": "IIT/NIT admission requires JEE Main + JEE Advanced",
+    "condition": {
+      "clusters": ["Electrical / Energy Engineering", "Mechatronics & Embedded Systems", "Computer Science · Systems"],
+      "requires": "JEE Main rank ≤ 50000 for NITs, JEE Advanced for IITs"
+    },
+    "consequence": "JEE preparation is essential for premier engineering institutes",
+    "priority": 9,
+    "hard_gate": false
+  },
+  {
+    "rule_id": "R003",
+    "name": "PCB_stream_for_biology_careers",
+    "description": "Biology-dependent careers require Physics-Chemistry-Biology stream",
+    "condition": {
+      "clusters": ["Medical · NEET pathway", "Biomedical & Life Sciences", "Agriculture & Environment"],
+      "stream": "science_pcb"
+    },
+    "consequence": "Students without Biology in Class 11-12 cannot take NEET or Biology-based entrance exams",
+    "priority": 9,
+    "hard_gate": true
+  },
+  {
+    "rule_id": "R004",
+    "name": "PCM_stream_for_engineering",
+    "description": "Core engineering streams require Physics-Chemistry-Math",
+    "condition": {
+      "clusters": ["Electrical / Energy Engineering", "Mechatronics & Embedded Systems"],
+      "stream": "science_pcm"
+    },
+    "consequence": "PCM is mandatory for JEE eligibility; PCB students cannot appear for JEE",
+    "priority": 9,
+    "hard_gate": true
+  },
+  {
+    "rule_id": "R005",
+    "name": "CLAT_for_NLU",
+    "description": "National Law University admission requires CLAT score",
+    "condition": {
+      "cluster": "Law & Governance",
+      "pathway": "NLU"
+    },
+    "consequence": "CLAT is conducted by Consortium of NLUs; top NLUs require 90+ percentile",
+    "priority": 8,
+    "hard_gate": false
+  },
+  {
+    "rule_id": "R006",
+    "name": "NID_NIFT_portfolio_exam",
+    "description": "NID and NIFT admissions require design aptitude tests and portfolio",
+    "condition": {
+      "cluster": "Design & Creative Arts",
+      "pathway": ["NID", "NIFT"]
+    },
+    "consequence": "Creative portfolio and design aptitude test (DAT/NID exam) are mandatory; marks alone insufficient",
+    "priority": 8,
+    "hard_gate": false
+  },
+  {
+    "rule_id": "R007",
+    "name": "low_ses_government_college_preference",
+    "description": "Students from low SES background should prioritize government college pathways",
+    "condition": {
+      "ses_level": "low"
+    },
+    "consequence": "Government colleges offer subsidized fees; scholarship schemes (PM-YASASVI, SC/ST scholarships) available",
+    "priority": 7,
+    "hard_gate": false,
+    "recommendation": "Focus on competitive exams for government institutions; explore central sector scholarships"
+  },
+  {
+    "rule_id": "R008",
+    "name": "rural_agriculture_affinity",
+    "description": "Rural students with agricultural background have advantage in agri-sector",
+    "condition": {
+      "location_type": "rural",
+      "clusters": ["Agriculture & Environment"]
+    },
+    "consequence": "Practical agricultural knowledge + government agri-officer roles in home state",
+    "priority": 6,
+    "hard_gate": false
+  },
+  {
+    "rule_id": "R009",
+    "name": "commerce_stream_finance_fit",
+    "description": "Commerce stream students have natural advantage for finance careers",
+    "condition": {
+      "stream": "commerce",
+      "cluster": "Commerce & Finance"
+    },
+    "consequence": "Accountancy and Business Studies at +2 level directly relevant to CA/CMA foundation exams",
+    "priority": 8,
+    "hard_gate": false
+  },
+  {
+    "rule_id": "R010",
+    "name": "high_math_engineering_boost",
+    "description": "Strong math scores (80+) significantly improve engineering success probability",
+    "condition": {
+      "academic_scores.math": {"gte": 80},
+      "clusters": ["Electrical / Energy Engineering", "Computer Science · Systems", "Mechatronics & Embedded Systems"]
+    },
+    "consequence": "High math aptitude correlates with JEE success and engineering college performance",
+    "priority": 7,
+    "hard_gate": false
+  },
+  {
+    "rule_id": "R011",
+    "name": "weak_math_engineering_warning",
+    "description": "Math scores below 50 are a significant barrier for engineering pathways",
+    "condition": {
+      "academic_scores.math": {"lt": 50},
+      "clusters": ["Electrical / Energy Engineering", "Computer Science · Systems"]
+    },
+    "consequence": "Core engineering requires strong mathematics foundation; remedial math support needed",
+    "priority": 8,
+    "hard_gate": false,
+    "warning": "Consider reviewing math fundamentals or exploring non-math-intensive alternatives"
+  },
+  {
+    "rule_id": "R012",
+    "name": "upsc_any_stream",
+    "description": "Civil Services examination is open to graduates from any stream",
+    "condition": {
+      "cluster": "Law & Governance",
+      "pathway": "UPSC"
+    },
+    "consequence": "UPSC Prelims/Mains open to all graduates; optional subject should align with stream",
+    "priority": 7,
+    "hard_gate": false
+  },
+  {
+    "rule_id": "R013",
+    "name": "gate_for_psu_and_mtech",
+    "description": "GATE score is required for PSU recruitment and M.Tech admissions",
+    "condition": {
+      "clusters": ["Electrical / Energy Engineering", "Computer Science · Systems", "Mechatronics & Embedded Systems"],
+      "career_stage": "post_graduation"
+    },
+    "consequence": "GATE scores used by NTPC, BHEL, PGCIL, ONGC for direct recruitment; IIT M.Tech cutoffs 600+",
+    "priority": 7,
+    "hard_gate": false
+  },
+  {
+    "rule_id": "R014",
+    "name": "net_set_for_teaching",
+    "description": "College-level teaching positions require UGC-NET or state SET qualification",
+    "condition": {
+      "cluster": "Teaching & Education",
+      "pathway": "college_teaching"
+    },
+    "consequence": "NET/SET mandatory for Assistant Professor posts in government-aided colleges",
+    "priority": 7,
+    "hard_gate": true
+  },
+  {
+    "rule_id": "R015",
+    "name": "ca_foundation_after_class12",
+    "description": "CA Foundation exam can be attempted after Class 12",
+    "condition": {
+      "cluster": "Commerce & Finance",
+      "pathway": "CA"
+    },
+    "consequence": "ICAI CA Foundation → Intermediate → Final → 3 years articleship; total 4.5-5 years after +2",
+    "priority": 6,
+    "hard_gate": false
+  },
+  {
+    "rule_id": "R016",
+    "name": "arts_stream_civil_services",
+    "description": "Arts stream students with history/polity/economy background suited for UPSC",
+    "condition": {
+      "stream": "arts",
+      "cluster": "Law & Governance"
+    },
+    "consequence": "Arts subjects (History, Geography, Political Science) overlap heavily with UPSC Mains syllabus",
+    "priority": 6,
+    "hard_gate": false
+  },
+  {
+    "rule_id": "R017",
+    "name": "digital_media_no_formal_gate",
+    "description": "Digital media and content creation does not require specific entrance exam",
+    "condition": {
+      "cluster": "Media & Communication",
+      "pathway": "digital_media"
+    },
+    "consequence": "Portfolio/content quality matters more than formal degrees; self-learning via platforms valid",
+    "priority": 5,
+    "hard_gate": false
+  },
+  {
+    "rule_id": "R018",
+    "name": "iit_jam_for_science_masters",
+    "description": "IIT JAM is the gateway for M.Sc admissions at IITs for science graduates",
+    "condition": {
+      "clusters": ["Biomedical & Life Sciences", "Agriculture & Environment"],
+      "pathway": "IIT_MSc"
+    },
+    "consequence": "IIT JAM in Biology/Biochemistry/Chemistry opens M.Sc at 20+ IITs with excellent research opportunities",
+    "priority": 7,
+    "hard_gate": false
+  },
+  {
+    "rule_id": "R019",
+    "name": "scholarship_schemes_awareness",
+    "description": "Multiple government scholarship schemes available based on category and income",
+    "condition": {
+      "ses_level": ["low", "medium_low"]
+    },
+    "consequence": "Applicable schemes: NSP, PM-YASASVI (OBC/EWS), SC/ST Post-Matric, AICTE Pragati/Saksham, State scholarships",
+    "priority": 5,
+    "hard_gate": false
+  },
+  {
+    "rule_id": "R020",
+    "name": "first_gen_learner_flag",
+    "description": "First-generation college students require additional navigation support",
+    "condition": {
+      "parent_education": "below_graduation"
+    },
+    "consequence": "May need extra guidance on college application process, hostel living, and career navigation",
+    "priority": 5,
+    "hard_gate": false,
+    "recommendation": "Connect with college counseling cells and alumni networks early"
+  }
+]
