@@ -1,0 +1,126 @@
+services:
+  postgres:
+    image: postgres:16-alpine
+    restart: unless-stopped
+    environment:
+      POSTGRES_DB: idisha
+      POSTGRES_USER: idisha
+      POSTGRES_PASSWORD: idisha_secret
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U $$POSTGRES_USER -d $$POSTGRES_DB"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+      start_period: 10s
+    ports:
+      - "5433:5432"
+    networks:
+      - idisha-net
+
+  redis:
+    image: redis:7-alpine
+    restart: unless-stopped
+    command: redis-server --appendonly yes
+    volumes:
+      - redis_data:/data
+    healthcheck:
+      test: ["CMD", "redis-cli", "ping"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+      start_period: 5s
+    ports:
+      - "6380:6379"
+    networks:
+      - idisha-net
+
+  qdrant:
+    image: qdrant/qdrant:latest
+    restart: unless-stopped
+    volumes:
+      - qdrant_data:/qdrant/storage
+    healthcheck:
+      test: ["CMD-SHELL", "wget -qO- http://127.0.0.1:6333/healthz 2>/dev/null | grep -q ok || exit 1"]
+      interval: 15s
+      timeout: 5s
+      retries: 5
+      start_period: 15s
+    ports:
+      - "6333:6333"
+      - "6334:6334"
+    networks:
+      - idisha-net
+
+  backend:
+    build:
+      context: ./backend
+    restart: unless-stopped
+    command: uvicorn app.main:app --host 0.0.0.0 --port 8000 --reload
+    depends_on:
+      postgres:
+        condition: service_healthy
+      redis:
+        condition: service_healthy
+      qdrant:
+        condition: service_healthy
+    env_file:
+      - ./backend/.env
+    volumes:
+      - ./backend:/app
+    ports:
+      - "8000:8000"
+    networks:
+      - idisha-net
+
+  student-app:
+    build:
+      context: ./apps/student
+    restart: unless-stopped
+    env_file:
+      - ./apps/student/.env.local
+    depends_on:
+      backend:
+        condition: service_started
+    ports:
+      - "3000:3000"
+    networks:
+      - idisha-net
+
+  counselor-app:
+    build:
+      context: ./apps/counselor
+    restart: unless-stopped
+    env_file:
+      - ./apps/counselor/.env.local
+    depends_on:
+      backend:
+        condition: service_started
+    ports:
+      - "3001:3001"
+    networks:
+      - idisha-net
+
+  admin-app:
+    build:
+      context: ./apps/admin
+    restart: unless-stopped
+    env_file:
+      - ./apps/admin/.env.local
+    depends_on:
+      backend:
+        condition: service_started
+    ports:
+      - "3002:3002"
+    networks:
+      - idisha-net
+
+volumes:
+  postgres_data:
+  redis_data:
+  qdrant_data:
+
+networks:
+  idisha-net:
+    driver: bridge

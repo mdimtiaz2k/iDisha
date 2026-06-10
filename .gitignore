@@ -1,0 +1,71 @@
+# Dependencies
+node_modules
+.pnp
+.pnp.js
+
+# Build outputs
+.next
+dist
+build
+.turbo
+
+# Python
+__pycache__
+*.py[cod]
+.venv
+venv
+*.egg-info
+.mypy_cache
+.ruff_cache
+
+# Env files
+.env
+.env.local
+.env.*.local
+*.env
+
+# Databases
+*.db
+*.sqlite
+
+# Docker volumes
+postgres_data
+redis_data
+qdrant_data
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode
+.idea
+*.iml
+
+# Logs
+*.log
+logs/
+
+# ML models
+*.pkl
+*.joblib
+*.model
+models/checkpoints/
+
+# Alembic
+alembic/versions/*.pyc
+
+# TypeScript build info
+*.tsbuildinfo
+**/*.tsbuildinfo
+
+# Test cache
+.pytest_cache/
+**/.pytest_cache/
+
+# Simulation results
+backend/scripts/results/
+
+# Coverage
+.coverage
+htmlcov/
