@@ -541,4 +541,4 @@ This is a research prototype. Issues and PRs welcome. When contributing:
 
 ## License
 
-Private research project — IDSIL / iDisha. All rights reserved.
+Private research project — iDisha. All rights reserved.
